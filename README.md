@@ -41,5 +41,4 @@ Key gắn với máy, không dùng được trên máy khác. Cần hỗ trợ: 
 
 - App tự backup save trước mỗi lần lưu, xem ở mục **Backup** trong app.
 - Đóng hẳn game trước khi sửa.
-- Dữ liệu món đồ và icon dựa trên [savegame editor của Marc Robledo](https://github.com/marcrobledo/savegame-editors). Font Be Vietnam Pro (SIL OFL).
 - App không liên quan đến Nintendo.
